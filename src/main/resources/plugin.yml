@@ -1,0 +1,14 @@
+name: DiaPickaxeCore
+version: 1.0
+main: org.mundo.diapickaxe.Main
+api-version: '1.21'
+author: Mundo
+
+commands:
+  곡괭이:
+    aliases: [diapickaxe, dpick]
+    usage: /곡괭이
+
+permissions:
+  diapickaxe.admin:
+    default: op

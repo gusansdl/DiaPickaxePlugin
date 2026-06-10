@@ -1,0 +1,70 @@
+prefix: "&b[DiaPickaxe] &f"
+
+gui:
+  title: "&8곡괭이 강화"
+  size: 54
+  pickaxe-slot: 22
+  efficiency-slot: 30
+  fortune-slot: 31
+  unbreaking-slot: 32
+  upgrade-3x3-slot: 49
+
+vanilla-max:
+  efficiency: 5
+  fortune: 3
+  unbreaking: 3
+
+max-level:
+  efficiency: 25
+  fortune: 25
+  unbreaking: 25
+
+enhance:
+  cost-material: DIAMOND
+  base-cost: 3
+  cost-increase-per-level: 1
+
+  # 성공 확률
+  rates:
+    6-10: 80
+    11-15: 60
+    16-20: 40
+    21-25: 25
+
+  # 실패 시 레벨 하락 여부
+  downgrade-on-fail: false
+
+three-by-three-upgrade:
+  enabled: true
+  cost-material: DIAMOND_BLOCK
+  cost-amount: 10
+  success-rate: 30
+
+three-by-three-mining:
+  enabled: true
+  only-listed-worlds: true
+  worlds:
+    - mine
+  disable-in-creative: true
+  damage-tool: true
+
+allowed-blocks:
+  - STONE
+  - DEEPSLATE
+  - TUFF
+  - DIAMOND_ORE
+  - DEEPSLATE_DIAMOND_ORE
+  - COAL_ORE
+  - DEEPSLATE_COAL_ORE
+  - IRON_ORE
+  - DEEPSLATE_IRON_ORE
+  - GOLD_ORE
+  - DEEPSLATE_GOLD_ORE
+  - COPPER_ORE
+  - DEEPSLATE_COPPER_ORE
+  - REDSTONE_ORE
+  - DEEPSLATE_REDSTONE_ORE
+  - LAPIS_ORE
+  - DEEPSLATE_LAPIS_ORE
+  - EMERALD_ORE
+  - DEEPSLATE_EMERALD_ORE
